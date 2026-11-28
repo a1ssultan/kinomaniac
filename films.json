@@ -1,0 +1,1117 @@
+[
+  {
+    "id": "f-01",
+    "title": "Интерстеллар",
+    "original_title": "Interstellar",
+    "year": 2014,
+    "minutes": 169,
+    "genres": [
+      "приключения",
+      "фантастика"
+    ],
+    "countries": [
+      "США",
+      "Великобритания",
+      "Канада"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Земля почти непригодна для жизни, и команда астронавтов отправляется через червоточину искать человечеству новый дом. Отец, улетевший от дочери, сражается со временем, которое течёт по-разному.",
+    "source": "https://www.imdb.com/title/tt0816692/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q13417189 (year, Russian title)"
+  },
+  {
+    "id": "f-02",
+    "title": "Марсианин",
+    "original_title": "The Martian",
+    "year": 2015,
+    "minutes": 144,
+    "genres": [
+      "приключения",
+      "драма",
+      "фантастика"
+    ],
+    "countries": [
+      "США",
+      "Великобритания",
+      "Венгрия",
+      "Иордания"
+    ],
+    "languages": [
+      "английский",
+      "китайский"
+    ],
+    "description": "Астронавта по ошибке оставляют одного на Марсе. Ему приходится выращивать еду и чинить технику, чтобы дожить до спасения.",
+    "source": "https://www.imdb.com/title/tt3659388/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q18547944 (year, Russian title)"
+  },
+  {
+    "id": "f-03",
+    "title": "Прибытие",
+    "original_title": "Arrival",
+    "year": 2016,
+    "minutes": 116,
+    "genres": [
+      "драма",
+      "детектив",
+      "фантастика"
+    ],
+    "countries": [
+      "Канада",
+      "США"
+    ],
+    "languages": [
+      "английский",
+      "китайский",
+      "русский"
+    ],
+    "description": "По всему миру приземляются огромные инопланетные корабли, и лингвист Луиза Бэнкс пытается найти с пришельцами общий язык, пока страны готовятся к войне.",
+    "source": "https://www.imdb.com/title/tt2543164/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q20382729 (year, Russian title)"
+  },
+  {
+    "id": "f-04",
+    "title": "Назад в будущее",
+    "original_title": "Back to the Future",
+    "year": 1985,
+    "minutes": 116,
+    "genres": [
+      "приключения",
+      "комедия",
+      "фантастика"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Школьник Марти Макфлай на машине времени, построенной его другом-учёным Доком Брауном, случайно попадает на 30 лет назад и мешает знакомству собственных родителей.",
+    "source": "https://www.imdb.com/title/tt0088763/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q91540 (year, Russian title)"
+  },
+  {
+    "id": "f-05",
+    "title": "Грань будущего",
+    "original_title": "Edge of Tomorrow",
+    "year": 2014,
+    "minutes": 113,
+    "genres": [
+      "боевик",
+      "приключения",
+      "фантастика"
+    ],
+    "countries": [
+      "США",
+      "Канада",
+      "Индия",
+      "Австралия"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Солдат на войне с инопланетянами после каждой гибели заново проживает один и тот же день и вместе с опытной воительницей ищет способ уничтожить врага.",
+    "source": "https://www.imdb.com/title/tt1631867/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q1187607 (year, Russian title)"
+  },
+  {
+    "id": "f-06",
+    "title": "День сурка",
+    "original_title": "Groundhog Day",
+    "year": 1993,
+    "minutes": 101,
+    "genres": [
+      "комедия",
+      "драма",
+      "фэнтези"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский",
+      "французский",
+      "итальянский"
+    ],
+    "description": "Язвительный телеведущий прогноза погоды застревает во временной петле и раз за разом проживает один и тот же день в маленьком городке.",
+    "source": "https://www.imdb.com/title/tt0107048/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q488655 (year, Russian title)"
+  },
+  {
+    "id": "f-07",
+    "title": "Из машины",
+    "original_title": "Ex Machina",
+    "year": 2014,
+    "minutes": 108,
+    "genres": [
+      "драма",
+      "фантастика",
+      "триллер"
+    ],
+    "countries": [
+      "Великобритания",
+      "США"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Молодого программиста приглашают проверить, насколько человечен гуманоидный робот с искусственным интеллектом, и эксперимент оборачивается опасной игрой.",
+    "source": "https://www.imdb.com/title/tt0470752/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q16635326 (year, Russian title)"
+  },
+  {
+    "id": "f-08",
+    "title": "Она",
+    "original_title": "Her",
+    "year": 2013,
+    "minutes": 126,
+    "genres": [
+      "драма",
+      "мелодрама",
+      "фантастика"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "В недалёком будущем одинокий писатель влюбляется в операционную систему с искусственным интеллектом, созданную угадывать все его желания.",
+    "source": "https://www.imdb.com/title/tt1798709/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q788822 (year, Russian title)"
+  },
+  {
+    "id": "f-09",
+    "title": "ВАЛЛ•И",
+    "original_title": "WALL·E",
+    "year": 2008,
+    "minutes": 98,
+    "genres": [
+      "мультфильм",
+      "приключения",
+      "семейный"
+    ],
+    "countries": [
+      "США",
+      "Япония"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Люди покинули замусоренную Землю, а маленький робот-уборщик влюбляется в летающего робота-разведчика и помогает вернуть людям надежду.",
+    "source": "https://www.imdb.com/title/tt0910970/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q104905 (year, Russian title)"
+  },
+  {
+    "id": "f-10",
+    "title": "Матрица",
+    "original_title": "The Matrix",
+    "year": 1999,
+    "minutes": 136,
+    "genres": [
+      "боевик",
+      "фантастика"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Хакер узнаёт, что привычный мир — компьютерная симуляция, которую создали машины, и вступает в борьбу за свободу людей.",
+    "source": "https://www.imdb.com/title/tt0133093/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q83495 (year, Russian title)"
+  },
+  {
+    "id": "f-11",
+    "title": "Чёрный лебедь",
+    "original_title": "Black Swan",
+    "year": 2010,
+    "minutes": 108,
+    "genres": [
+      "драма",
+      "триллер"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский",
+      "французский",
+      "итальянский"
+    ],
+    "description": "Неуверенная в себе балерина получает роль мечты в «Лебедином озере», но под давлением граница между реальностью и галлюцинациями начинает стираться.",
+    "source": "https://www.imdb.com/title/tt0947798/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q180214 (year, Russian title)"
+  },
+  {
+    "id": "f-12",
+    "title": "Одержимость",
+    "original_title": "Whiplash",
+    "year": 2014,
+    "minutes": 106,
+    "genres": [
+      "драма",
+      "музыка"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Молодой барабанщик поступает в элитную музыкальную консерваторию, где жестокий преподаватель доводит учеников до предела ради величия.",
+    "source": "https://www.imdb.com/title/tt2582802/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q15648198 (year, Russian title)"
+  },
+  {
+    "id": "f-13",
+    "title": "Остров проклятых",
+    "original_title": "Shutter Island",
+    "year": 2010,
+    "minutes": 138,
+    "genres": [
+      "детектив",
+      "триллер"
+    ],
+    "countries": [
+      "Канада",
+      "США"
+    ],
+    "languages": [
+      "английский",
+      "немецкий"
+    ],
+    "description": "Двое федеральных маршалов приезжают в психиатрическую лечебницу на мрачном острове, чтобы расследовать исчезновение пациентки.",
+    "source": "https://www.imdb.com/title/tt1130884/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q210364 (year, Russian title)"
+  },
+  {
+    "id": "f-14",
+    "title": "Отель «Гранд Будапешт»",
+    "original_title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "minutes": 99,
+    "genres": [
+      "комедия",
+      "драма"
+    ],
+    "countries": [
+      "США",
+      "Германия"
+    ],
+    "languages": [
+      "английский",
+      "французский",
+      "немецкий"
+    ],
+    "description": "Владелец старого роскошного отеля рассказывает писателю, как в юности служил посыльным у легендарного консьержа в эпоху расцвета гостиницы.",
+    "source": "https://www.imdb.com/title/tt2278388/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q3521099 (year, Russian title)"
+  },
+  {
+    "id": "f-15",
+    "title": "1+1",
+    "original_title": "The Intouchables",
+    "year": 2011,
+    "minutes": 112,
+    "genres": [
+      "комедия",
+      "драма"
+    ],
+    "countries": [
+      "Франция"
+    ],
+    "languages": [
+      "французский",
+      "английский"
+    ],
+    "description": "Парализованный после несчастного случая аристократ нанимает в сиделки парня из неблагополучного пригорода, и между ними завязывается дружба.",
+    "source": "https://www.imdb.com/title/tt1675434/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q595 (year, Russian title)"
+  },
+  {
+    "id": "f-16",
+    "title": "Амели",
+    "original_title": "Amélie",
+    "year": 2001,
+    "minutes": 122,
+    "genres": [
+      "комедия",
+      "мелодрама"
+    ],
+    "countries": [
+      "Франция",
+      "Германия"
+    ],
+    "languages": [
+      "французский",
+      "русский",
+      "английский"
+    ],
+    "description": "Мечтательная парижская официантка Амели решает тайно делать окружающих счастливее и по пути находит собственную любовь.",
+    "source": "https://www.imdb.com/title/tt0211915/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q484048 (year, Russian title)"
+  },
+  {
+    "id": "f-17",
+    "title": "Один дома",
+    "original_title": "Home Alone",
+    "year": 1990,
+    "minutes": 103,
+    "genres": [
+      "комедия",
+      "семейный"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский",
+      "французский"
+    ],
+    "description": "Восьмилетнего мальчишку по ошибке забывают дома на Рождество, и он в одиночку защищает дом от двух незадачливых грабителей.",
+    "source": "https://www.imdb.com/title/tt0099785/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q105031 (year, Russian title)"
+  },
+  {
+    "id": "f-18",
+    "title": "История игрушек",
+    "original_title": "Toy Story",
+    "year": 1995,
+    "minutes": 81,
+    "genres": [
+      "мультфильм",
+      "приключения",
+      "комедия"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Ковбой Вуди ревнует хозяина к новой игрушке — космическому рейнджеру Баззу, но, потерявшись, им приходится объединиться, чтобы вернуться домой.",
+    "source": "https://www.imdb.com/title/tt0114709/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q171048 (year, Russian title)"
+  },
+  {
+    "id": "f-19",
+    "title": "Унесённые призраками",
+    "original_title": "Spirited Away",
+    "year": 2001,
+    "minutes": 124,
+    "genres": [
+      "мультфильм",
+      "приключения",
+      "семейный"
+    ],
+    "countries": [
+      "Япония",
+      "США"
+    ],
+    "languages": [
+      "японский",
+      "английский"
+    ],
+    "description": "Во время переезда десятилетняя девочка попадает в мир духов, богов и ведьм, где её родители превращаются в свиней, и ей нужно их спасти.",
+    "source": "https://www.imdb.com/title/tt0245429/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q155653 (year, Russian title)"
+  },
+  {
+    "id": "f-20",
+    "title": "Тайна Коко",
+    "original_title": "Coco",
+    "year": 2017,
+    "minutes": 105,
+    "genres": [
+      "мультфильм",
+      "приключения",
+      "драма"
+    ],
+    "countries": [
+      "США",
+      "Мексика",
+      "Япония"
+    ],
+    "languages": [
+      "английский",
+      "испанский"
+    ],
+    "description": "Мальчик Мигель мечтает о музыке, которую запрещает его семья, и попадает в Страну мёртвых, чтобы найти прапрадеда — легендарного певца.",
+    "source": "https://www.imdb.com/title/tt2380307/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q5815826 (year, Russian title)"
+  },
+  {
+    "id": "f-21",
+    "title": "Вверх",
+    "original_title": "Up",
+    "year": 2009,
+    "minutes": 96,
+    "genres": [
+      "мультфильм",
+      "приключения",
+      "комедия"
+    ],
+    "countries": [
+      "США",
+      "Япония"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Ворчливый старик привязывает к дому тысячи воздушных шаров и улетает в Южную Америку, не заметив на крыльце юного скаута.",
+    "source": "https://www.imdb.com/title/tt1049413/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q174811 (year, Russian title)"
+  },
+  {
+    "id": "f-22",
+    "title": "Мой сосед Тоторо",
+    "original_title": "My Neighbor Totoro",
+    "year": 1988,
+    "minutes": 86,
+    "genres": [
+      "мультфильм",
+      "приключения",
+      "комедия"
+    ],
+    "countries": [
+      "Япония"
+    ],
+    "languages": [
+      "японский"
+    ],
+    "description": "Две сестры переезжают в деревню поближе к больной маме и знакомятся с добрыми лесными духами, среди которых огромный Тоторо.",
+    "source": "https://www.imdb.com/title/tt0096283/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q39571 (year, Russian title)"
+  },
+  {
+    "id": "f-23",
+    "title": "Приключения Паддингтона 2",
+    "original_title": "Paddington 2",
+    "year": 2017,
+    "minutes": 103,
+    "genres": [
+      "приключения",
+      "комедия",
+      "семейный"
+    ],
+    "countries": [
+      "Великобритания",
+      "Франция"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Медвежонок Паддингтон подрабатывает, чтобы купить тёте Люси подарок на сотый день рождения, но подарок крадут, а в тюрьму попадает сам Паддингтон.",
+    "source": "https://www.imdb.com/title/tt4468740/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q27590871 (year, Russian title)"
+  },
+  {
+    "id": "f-24",
+    "title": "Паразиты",
+    "original_title": "Parasite",
+    "year": 2019,
+    "minutes": 132,
+    "genres": [
+      "драма",
+      "триллер"
+    ],
+    "countries": [
+      "Южная Корея"
+    ],
+    "languages": [
+      "корейский",
+      "английский"
+    ],
+    "description": "Бедная семья Ким хитростью устраивается работать в дом богатой семьи Пак, но жадность и классовое неравенство приводят к катастрофе.",
+    "source": "https://www.imdb.com/title/tt6751668/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q61448040 (year, Russian title)"
+  },
+  {
+    "id": "f-25",
+    "title": "Семь",
+    "original_title": "Seven",
+    "year": 1995,
+    "minutes": 127,
+    "genres": [
+      "криминал",
+      "драма",
+      "детектив"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Двое детективов выслеживают серийного убийцу, который выбирает жертв по семи смертным грехам.",
+    "source": "https://www.imdb.com/title/tt0114369/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q190908 (year, Russian title)"
+  },
+  {
+    "id": "f-26",
+    "title": "Прочь",
+    "original_title": "Get Out",
+    "year": 2017,
+    "minutes": 104,
+    "genres": [
+      "ужасы",
+      "детектив",
+      "триллер"
+    ],
+    "countries": [
+      "США",
+      "Япония"
+    ],
+    "languages": [
+      "английский",
+      "суахили"
+    ],
+    "description": "Темнокожий парень едет на выходные знакомиться с родителями своей белой девушки, и смутная тревога перерастает в кошмар.",
+    "source": "https://www.imdb.com/title/tt5052448/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q25136235 (year, Russian title)"
+  },
+  {
+    "id": "f-27",
+    "title": "Сияние",
+    "original_title": "The Shining",
+    "year": 1980,
+    "minutes": 146,
+    "genres": [
+      "драма",
+      "ужасы"
+    ],
+    "countries": [
+      "Великобритания",
+      "США"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Семья на зиму остаётся смотрителями в уединённом горном отеле, где зловещая сила толкает отца к насилию, а сын видит жуткие видения.",
+    "source": "https://www.imdb.com/title/tt0081505/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q186341 (year, Russian title)"
+  },
+  {
+    "id": "f-28",
+    "title": "Тихое место",
+    "original_title": "A Quiet Place",
+    "year": 2018,
+    "minutes": 90,
+    "genres": [
+      "драма",
+      "ужасы",
+      "фантастика"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский",
+      "американский жестовый"
+    ],
+    "description": "Семья пытается выжить в мире, захваченном слепыми инопланетными тварями, которые охотятся на любой звук.",
+    "source": "https://www.imdb.com/title/tt6644200/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q39070473 (year, Russian title)"
+  },
+  {
+    "id": "f-29",
+    "title": "Список Шиндлера",
+    "original_title": "Schindler's List",
+    "year": 1993,
+    "minutes": 196,
+    "genres": [
+      "биография",
+      "драма",
+      "исторический"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский",
+      "иврит",
+      "немецкий",
+      "польский",
+      "латынь"
+    ],
+    "description": "В оккупированной Польше времён Второй мировой промышленник Оскар Шиндлер спасает от гибели более тысячи евреев, работавших на его фабрике.",
+    "source": "https://www.imdb.com/title/tt0108052/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q483941 (year, Russian title)"
+  },
+  {
+    "id": "f-30",
+    "title": "Гладиатор",
+    "original_title": "Gladiator",
+    "year": 2000,
+    "minutes": 155,
+    "genres": [
+      "боевик",
+      "приключения",
+      "драма"
+    ],
+    "countries": [
+      "Великобритания",
+      "Мальта",
+      "Марокко",
+      "США"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Преданный римский полководец становится рабом и гладиатором и стремится отомстить императору, убившему его семью.",
+    "source": "https://www.imdb.com/title/tt0172495/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q128518 (year, Russian title)"
+  },
+  {
+    "id": "f-31",
+    "title": "1917",
+    "original_title": "1917",
+    "year": 2019,
+    "minutes": 119,
+    "genres": [
+      "драма",
+      "военный"
+    ],
+    "countries": [
+      "Великобритания",
+      "Индия",
+      "Испания",
+      "Южная Корея",
+      "США"
+    ],
+    "languages": [
+      "английский",
+      "французский",
+      "немецкий"
+    ],
+    "description": "Первая мировая война: двое молодых британских солдат должны пересечь вражескую территорию и доставить приказ, который спасёт 1600 человек от ловушки.",
+    "source": "https://www.imdb.com/title/tt8579674/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q62721520 (year, Russian title)"
+  },
+  {
+    "id": "f-32",
+    "title": "Безумный Макс: Дорога ярости",
+    "original_title": "Mad Max: Fury Road",
+    "year": 2015,
+    "minutes": 120,
+    "genres": [
+      "боевик",
+      "приключения",
+      "фантастика"
+    ],
+    "countries": [
+      "Австралия",
+      "США"
+    ],
+    "languages": [
+      "английский",
+      "русский"
+    ],
+    "description": "В постапокалиптической пустыне воительница Фуриоса бежит от тирана вместе с его пленницами, и к ним примыкает бродяга Макс.",
+    "source": "https://www.imdb.com/title/tt1392190/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q1757288 (year, Russian title)"
+  },
+  {
+    "id": "f-33",
+    "title": "Леон",
+    "original_title": "Léon: The Professional",
+    "year": 1994,
+    "minutes": 110,
+    "genres": [
+      "боевик",
+      "криминал",
+      "драма"
+    ],
+    "countries": [
+      "Франция",
+      "США"
+    ],
+    "languages": [
+      "английский",
+      "итальянский",
+      "французский"
+    ],
+    "description": "Двенадцатилетняя девочка, семью которой убили продажные полицейские, просит помощи у одинокого наёмного убийцы-соседа.",
+    "source": "https://www.imdb.com/title/tt0110413/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q484675 (year, Russian title)"
+  },
+  {
+    "id": "f-34",
+    "title": "Ла-Ла Ленд",
+    "original_title": "La La Land",
+    "year": 2016,
+    "minutes": 128,
+    "genres": [
+      "комедия",
+      "драма",
+      "музыка"
+    ],
+    "countries": [
+      "США",
+      "Гонконг"
+    ],
+    "languages": [
+      "английский",
+      "кантонский"
+    ],
+    "description": "Джазовый пианист и начинающая актриса влюбляются в Лос-Анджелесе, но мечты о карьере ставят их любовь под удар.",
+    "source": "https://www.imdb.com/title/tt3783958/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q20856802 (year, Russian title)"
+  },
+  {
+    "id": "f-35",
+    "title": "Перед рассветом",
+    "original_title": "Before Sunrise",
+    "year": 1995,
+    "minutes": 101,
+    "genres": [
+      "комедия",
+      "драма",
+      "мелодрама"
+    ],
+    "countries": [
+      "США",
+      "Австрия"
+    ],
+    "languages": [
+      "английский",
+      "немецкий",
+      "французский"
+    ],
+    "description": "Американец и француженка знакомятся в поезде и проводят вместе одну ночь в Вене, зная, что утром им придётся расстаться.",
+    "source": "https://www.imdb.com/title/tt0112471/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q659609 (year, Russian title)"
+  },
+  {
+    "id": "f-36",
+    "title": "Побег из Шоушенка",
+    "original_title": "The Shawshank Redemption",
+    "year": 1994,
+    "minutes": 142,
+    "genres": [
+      "драма"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Банкира приговаривают к пожизненному сроку в тюрьме Шоушенк, где он находит друга и не теряет надежды среди жестокости и коррупции.",
+    "source": "https://www.imdb.com/title/tt0111161/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q172241 (year, Russian title)"
+  },
+  {
+    "id": "f-37",
+    "title": "Умница Уилл Хантинг",
+    "original_title": "Good Will Hunting",
+    "year": 1997,
+    "minutes": 126,
+    "genres": [
+      "драма",
+      "мелодрама"
+    ],
+    "countries": [
+      "США"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Уборщик с гениальными способностями к математике работает с психотерапевтом, который помогает ему разобраться в себе и выбрать путь.",
+    "source": "https://www.imdb.com/title/tt0119217/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q193835 (year, Russian title)"
+  },
+  {
+    "id": "f-38",
+    "title": "Брат",
+    "original_title": "Brother",
+    "year": 1997,
+    "minutes": 99,
+    "genres": [
+      "криминал",
+      "драма",
+      "триллер"
+    ],
+    "countries": [
+      "Россия"
+    ],
+    "languages": [
+      "русский",
+      "английский",
+      "французский"
+    ],
+    "description": "Демобилизованный солдат приезжает в Петербург к старшему брату и втягивается в криминальный мир, следуя собственному кодексу чести.",
+    "source": "https://www.imdb.com/title/tt0118767/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q1192679 (year, Russian title)"
+  },
+  {
+    "id": "f-39",
+    "title": "Беги, Лола, беги",
+    "original_title": "Run Lola Run",
+    "year": 1998,
+    "minutes": 80,
+    "genres": [
+      "боевик",
+      "криминал",
+      "триллер"
+    ],
+    "countries": [
+      "Германия"
+    ],
+    "languages": [
+      "немецкий",
+      "английский",
+      "японский"
+    ],
+    "description": "У Лолы есть всего 20 минут, чтобы найти 100 000 марок и спасти своего парня, и история трижды разыгрывается по-разному.",
+    "source": "https://www.imdb.com/title/tt0130827/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q468697 (year, Russian title)"
+  },
+  {
+    "id": "f-40",
+    "title": "Лабиринт фавна",
+    "original_title": "Pan's Labyrinth",
+    "year": 2006,
+    "minutes": 118,
+    "genres": [
+      "драма",
+      "фэнтези",
+      "военный"
+    ],
+    "countries": [
+      "Мексика",
+      "Испания"
+    ],
+    "languages": [
+      "испанский"
+    ],
+    "description": "Франкистская Испания, 1944 год. Девочка встречает фавна, который называет её принцессой и даёт три опасных задания.",
+    "source": "https://www.imdb.com/title/tt0457430/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q216006 (year, Russian title)"
+  },
+  {
+    "id": "kz-01",
+    "title": "Рэкетир",
+    "year": 2007,
+    "minutes": 80,
+    "genres": [
+      "криминал",
+      "драма",
+      "боевик"
+    ],
+    "countries": [
+      "Казахстан"
+    ],
+    "languages": [
+      "русский"
+    ],
+    "description": "Начало 90-х, Алма-Ата. Подающий надежды боксёр Саян решает пробивать дорогу в жизни кулаками и уходит в рэкет, но быстро понимает, что за всё приходится платить.",
+    "source": "https://www.imdb.com/title/tt1677719/",
+    "source_note": "course example films_kz_example.json, data kept as given"
+  },
+  {
+    "id": "kz-02",
+    "title": "Шал",
+    "year": 2012,
+    "minutes": 102,
+    "genres": [
+      "драма",
+      "приключения"
+    ],
+    "countries": [
+      "Казахстан"
+    ],
+    "languages": [
+      "казахский",
+      "русский"
+    ],
+    "description": "«Старик и море» Хемингуэя, перенесённый в зимнюю казахскую степь: старый чабан в буран остаётся один на один с волками и спасает отару и собственную жизнь.",
+    "source": "https://en.wikipedia.org/wiki/The_Old_Man_(2012_film)",
+    "source_note": "course example films_kz_example.json, data kept as given"
+  },
+  {
+    "id": "kz-03",
+    "title": "Жаужүрек мың бала",
+    "year": 2012,
+    "minutes": 132,
+    "genres": [
+      "исторический",
+      "военный",
+      "драма"
+    ],
+    "countries": [
+      "Казахстан"
+    ],
+    "languages": [
+      "казахский"
+    ],
+    "description": "XVIII век, степь под ударами джунгар. Юный Сартай собирает отряд из молодых джигитов, чтобы сражаться за свободу своего народа.",
+    "source": "https://pro.imdb.com/title/tt1852040",
+    "source_note": "course example films_kz_example.json, data kept as given"
+  },
+  {
+    "id": "kz-04",
+    "title": "Бизнес по-казахски",
+    "year": 2016,
+    "minutes": 90,
+    "genres": [
+      "комедия"
+    ],
+    "countries": [
+      "Казахстан"
+    ],
+    "languages": [
+      "казахский",
+      "русский"
+    ],
+    "description": "Владелец убыточной гостиницы ждёт иностранного инвестора, но накануне презентации весь персонал увольняется, и на их места он зовёт своих родственников.",
+    "source": "https://en.wikipedia.org/wiki/Kazakh_Business",
+    "source_note": "course example films_kz_example.json, data kept as given"
+  },
+  {
+    "id": "kz-05",
+    "title": "Томирис",
+    "year": 2019,
+    "minutes": 156,
+    "genres": [
+      "исторический",
+      "драма",
+      "боевик"
+    ],
+    "countries": [
+      "Казахстан"
+    ],
+    "languages": [
+      "казахский",
+      "русский"
+    ],
+    "description": "История легендарной царицы степи, которая объединила племена саков и вступила в войну с персидским царём Киром.",
+    "source": "https://www.imdb.com/title/tt7985648/",
+    "source_note": "course example films_kz_example.json, data kept as given"
+  },
+  {
+    "id": "kz-06",
+    "title": "Айка",
+    "original_title": "Ayka",
+    "year": 2018,
+    "minutes": 100,
+    "genres": [
+      "драма"
+    ],
+    "countries": [
+      "Россия",
+      "Германия",
+      "Польша",
+      "Китай",
+      "Франция",
+      "Казахстан"
+    ],
+    "languages": [
+      "русский",
+      "киргизский"
+    ],
+    "description": "Молодая мигрантка из Киргизии в заснеженной Москве сразу после родов бросает ребёнка и бьётся за выживание, долги и работу.",
+    "source": "https://www.imdb.com/title/tt8305116/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q52009401 (year, Russian title)"
+  },
+  {
+    "id": "kz-07",
+    "title": "Тюльпан",
+    "original_title": "Tulpan",
+    "year": 2008,
+    "minutes": 100,
+    "genres": [
+      "комедия",
+      "драма"
+    ],
+    "countries": [
+      "Казахстан",
+      "Россия",
+      "Германия",
+      "Польша",
+      "Швейцария",
+      "Италия"
+    ],
+    "languages": [
+      "казахский",
+      "русский"
+    ],
+    "description": "Вернувшийся с флота Аса живёт в юрте у родни в казахской степи и мечтает стать чабаном, но для этого ему надо жениться на единственной невесте в округе — Тюльпан.",
+    "source": "https://www.imdb.com/title/tt0436854/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q584029 (year, Russian title)"
+  },
+  {
+    "id": "kz-08",
+    "title": "Дорога к матери",
+    "original_title": "The Road to Mother",
+    "year": 2016,
+    "minutes": 130,
+    "genres": [
+      "драма",
+      "исторический",
+      "военный"
+    ],
+    "countries": [
+      "Казахстан",
+      "Беларусь"
+    ],
+    "languages": [
+      "казахский",
+      "русский",
+      "турецкий"
+    ],
+    "description": "История нескольких поколений казахской семьи с 1930-х годов до наших дней: голод, война и разлука на фоне ключевых событий истории Казахстана.",
+    "source": "https://www.imdb.com/title/tt4470016/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q40805406 (year, Russian title)"
+  },
+  {
+    "id": "kz-09",
+    "title": "Уроки гармонии",
+    "original_title": "Harmony Lessons",
+    "year": 2013,
+    "minutes": 120,
+    "genres": [
+      "драма"
+    ],
+    "countries": [
+      "Казахстан",
+      "Германия",
+      "Франция"
+    ],
+    "languages": [
+      "казахский",
+      "русский"
+    ],
+    "description": "Одинокий подросток Аслан в новой сельской школе становится жертвой травли и готовит месть школьному заводиле Болату.",
+    "source": "https://www.imdb.com/title/tt2385101/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q5104640 (year, Russian title)"
+  },
+  {
+    "id": "kz-10",
+    "title": "Монгол",
+    "original_title": "Mongol: The Rise of Genghis Khan",
+    "year": 2007,
+    "minutes": 126,
+    "genres": [
+      "боевик",
+      "биография",
+      "драма"
+    ],
+    "countries": [
+      "Казахстан",
+      "Россия",
+      "Монголия",
+      "Германия"
+    ],
+    "languages": [
+      "монгольский",
+      "китайский"
+    ],
+    "description": "История ранней жизни Чингисхана: от раба и изгнанника до правителя, который объединил монгольские племена.",
+    "source": "https://www.imdb.com/title/tt0416044/",
+    "source_note": "OMDb API (runtime, genres, countries, languages); Wikidata http://www.wikidata.org/entity/Q733059 (year, Russian title)"
+  }
+]

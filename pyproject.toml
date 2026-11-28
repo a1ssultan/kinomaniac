@@ -1,0 +1,20 @@
+[project]
+name = "kinomaniac"
+version = "0.1.0"
+description = "AI movie recommender: LLM picks from a fixed catalog, code validates every id"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "openai>=3.60.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

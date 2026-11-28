@@ -1,0 +1,25 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# course materials (official checker, PDF) are not part of the submission
+materials/
+
+# OS / editor / temp
+.DS_Store
+.idea/
+.vscode/
+*.tmp
+*.swp
+*~
+*.log
+tmp/
